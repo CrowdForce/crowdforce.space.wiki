@@ -2,8 +2,7 @@ Welcome to the crowdforce.space wiki!
 
 # API
 
-http://crowdforce-api-lb-2087918798.eu-central-1.elb.amazonaws.com/
-http://crowdforce-api-lb-2087918798.eu-central-1.elb.amazonaws.com/swagger-ui.html 
+https://spi.crowdforce.ru/
 
 
 # Same ideas and inspired by
